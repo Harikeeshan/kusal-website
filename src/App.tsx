@@ -8,7 +8,7 @@ import { Footer } from './sections/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen font-sans text-slate-900 bg-white selection:bg-blue-100 dark:bg-slate-900">
+    <div className="min-h-screen font-sans text-slate-900 bg-blue-50 selection:bg-blue-100 dark:bg-slate-900">
       <Header />
       <main>
         <Hero />
